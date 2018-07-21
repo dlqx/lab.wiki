@@ -1,1 +1,3 @@
 Welcome to the lab wiki!
+
+Lorem ipsum dolor hic amet...
